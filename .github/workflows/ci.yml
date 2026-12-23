@@ -23,7 +23,7 @@ jobs:
 
       - run: rustup target add wasm32-unknown-unknown
       - name: install tools
-        uses: taiki-e/install-action@9f78f439ff4ba5688fff80825994fe9316579347 # ratchet:taiki-e/install-action@v2
+        uses: taiki-e/install-action@796b71f44efba433c90f3fb578eeb2fc2e0c364c # ratchet:taiki-e/install-action@v2
         with:
           tool: trunk@0.17
 
