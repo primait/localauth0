@@ -13,21 +13,6 @@ strip = true # Automatically strip symbols (elf) from the binary.
 
 [dependencies]
 actix-files = "0.7.0"
-actix-web = {
-    version = "4",
-    default-features = false,
-    features = [
-        "macros",
-        "compress-brotli",
-        "compress-gzip",
-        "compress-zstd",
-        "http2",
-        "unicode",
-        "compat",
-        "ws",
-        "openssl",
-    ],
-}
 
 derive-getters = "0.5.0"
 
@@ -54,6 +39,21 @@ tracing-subscriber = {version = "0.3", features = ["env-filter"]}
 futures = "0.3.21"
 reqwest = {version = "0.13.4", default-features = false, features = ["native-tls"]}
 tokio = {version = "1.43.1", default-features = false}
+
+[dependencies.actix-web]
+version = "4"
+default-features = false
+features = [
+    "macros",
+    "compress-brotli",
+    "compress-gzip",
+    "compress-zstd",
+    "http2",
+    "unicode",
+    "compat",
+    "ws",
+    "openssl",
+]
 
 [features]
 default = []
