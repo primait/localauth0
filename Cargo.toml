@@ -13,7 +13,21 @@ strip = true # Automatically strip symbols (elf) from the binary.
 
 [dependencies]
 actix-files = "0.7.0"
-actix-web = {version = "4", features = ["openssl"]}
+actix-web = {
+    version = "4",
+    default-features = false,
+    features = [
+        "macros",
+        "compress-brotli",
+        "compress-gzip",
+        "compress-zstd",
+        "http2",
+        "unicode",
+        "compat",
+        "ws",
+        "openssl",
+    ],
+}
 
 derive-getters = "0.5.0"
 
@@ -28,7 +42,7 @@ chrono = {version = "0.4.19", features = ["serde"]}
 
 thiserror = "2.0.12"
 
-jsonwebtoken = {version = "11.0.0", features = ["rust_crypto"]}
+jsonwebtoken = {version = "11.0.0", features = ["aws_lc_rs"]}
 rand = "0.10.1"
 uuid = {version = "1.1.2", features = ["v4"]}
 
